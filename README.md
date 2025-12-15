@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name=RandomSelector gui_app.py
